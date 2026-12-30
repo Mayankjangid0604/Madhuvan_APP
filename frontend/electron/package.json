@@ -51,7 +51,12 @@
     "extraResources": [
       {
         "from": "../backend",
-        "to": "backend"
+        "to": "backend",
+        "filter": [
+          "**/*",
+          "!.env",
+          "!config.json"
+        ]
       }
     ],
     "win": {
