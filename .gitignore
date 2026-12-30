@@ -28,6 +28,9 @@ backend/uploads/
 .env.local
 .env.*.local
 
+# Login key, created by the app on first start
+backend/config.json
+
 # OS files
 .DS_Store
 Thumbs.db
